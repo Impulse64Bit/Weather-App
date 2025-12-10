@@ -4,9 +4,6 @@
 import { WeatherData } from "@/types/weather";
 import { z } from "zod";
 
-// ... (forecastItemSchema and weatherSchema are correct)
-
-// Schema for an individual 3-hour forecast item
 const forecastItemSchema = z.object({
     dt: z.number(),
     main: z.object({
