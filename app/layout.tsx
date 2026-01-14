@@ -16,8 +16,8 @@ export const metadata: Metadata = {
   title: "SkyView",
   description: "Minimalist Weather App built with Next.js and OpenWeatherMap API",
   icons: {
-    icon: "public/sun-solid-full.svg",  // <-- must be inside /public
-    apple: "public/sun-solid-full.svg", // optional: for Apple devices
+    icon: "/sun-solid-full.svg",  
+    apple: "/sun-solid-full.svg", 
   },
 };
 
