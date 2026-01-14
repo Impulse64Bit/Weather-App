@@ -42,15 +42,7 @@ export default function Home() {
     formRef.current?.reset();
   };
 
-  // Framer Motion variants for hourly forecast
-  const hourlyVariants = {
-    hidden: { opacity: 0, x: 20 },
-    visible: (i: number) => ({
-      opacity: 1,
-      x: 0,
-      transition: { delay: i * 0.05, duration: 0.3, ease: "easeOut" },
-    }),
-  };
+  
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-sky-500 to-blue-600 p-4 flex flex-col items-center justify-center relative">
@@ -128,7 +120,6 @@ export default function Home() {
                         <motion.div
                           key={index}
                           custom={index}
-                          variants={hourlyVariants}
                           initial="hidden"
                           animate="visible"
                           className="flex flex-col items-center flex-shrink-0 w-12 sm:w-16 p-1 bg-white/60 rounded-lg shadow-md snap-center"
